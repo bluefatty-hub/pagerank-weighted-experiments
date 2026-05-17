@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+pagerank_outputs/
+pagerank_weight_comparison_outputs/
+pagerank_similarity_comparison_outputs/
+pagerank_hybrid_comparison_outputs/
+pagerank_parameter_sensitivity_outputs/
